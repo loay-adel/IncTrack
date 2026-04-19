@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Track Income</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <h1 class="main-text">Track Your Income & Sources</h1>
+    <div class="container">
+      <div class="inner-container">
+        <div class="input-group">
+          <label for="client-name" class="label-st">Client Name</label>
+          <input type="text" id="client-name" placeholder="e.g. Chris" />
+        </div>
+        <div class="input-group">
+          <label for="source" class="label-st">Source</label>
+          <textarea
+            id="source"
+            rows="1"
+            placeholder="e.g. Web Design"
+          ></textarea>
+        </div>
+        <div class="input-group">
+          <label for="amount" class="label-st"
+            >Amount <span class="dollar-sign">$</span></label
+          >
+          <input type="number" id="amount" class="amount" placeholder="0.00" />
+        </div>
+      </div>
+      <button class="confirmbtn">confirm</button>
+      <div class="button-container">
+        <button id="add-btn">Add Record</button>
+      </div>
+
+      <div class="result">
+        <table class="table-st">
+          <thead>
+            <tr>
+              <th>Client Name</th>
+              <th>Source</th>
+              <th>Take <span class="dollar-sign">$</span></th>
+              <th>Control</th>
+            </tr>
+          </thead>
+          <tbody class="result-t-b">
+            <tr>
+              <td>John doe</td>
+              <td>landing page</td>
+              <td class="amount-cell">50</td>
+              <td class="control-cell">
+                <i class="fa-solid fa-pen-to-square edit-icon"></i>
+                <i class="fa-solid fa-xmark delete-icon"></i>
+              </td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total Income</td>
+              <td class="total-cell">50</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
