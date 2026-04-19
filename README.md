@@ -19,7 +19,7 @@ A lightweight, browser-based financial management tool designed for tracking cli
 
 ## 🚀 Getting Started
 
-1. Clone the repository:
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/loay-adel/IncTrack.git](https://github.com/loay-adel/IncTrack.git)
    ```
